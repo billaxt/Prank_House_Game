@@ -223,4 +223,15 @@ choose=function(yes){if(active<0||!revealed||decided)return;stop();const card=sl
 #game .controls{min-height:0}#game .controls button{padding:clamp(6px,1.1dvh,12px) 8px}#game .options{margin:0}
 @media (orientation:portrait){#game{gap:clamp(2px,.45dvh,5px);padding-left:clamp(7px,2vw,12px);padding-right:clamp(7px,2vw,12px)}#game #stage{--deck-w:min(76vw,420px,calc(100cqh * 5 / 7))}#game #hand090{max-width:min(100%,54dvh,520px)}}
 @media (orientation:landscape) and (max-height:600px){#game #stage{position:absolute;left:12px;top:8px;bottom:8px;width:47%;--deck-w:min(36vw,420px,calc(100cqh * 5 / 7))}#game #media095,#game #hand090{width:48%;margin-left:auto;margin-right:0}#game #hand090{max-width:40dvh}}
-</style></body></html>
+</style><style id="layout097">
+#game .meta,#game #counter{display:none!important}
+#game #media095 button img,#game #media095 .audioArt095{display:none!important}
+#game #media095 button{font:900 clamp(15px,2.1dvh,23px)/1 Impact,'Arial Narrow',sans-serif;width:auto;min-width:64px;height:100%;justify-content:center;letter-spacing:.4px}
+#game #media095 button.unavailable{opacity:.4}
+#game #media095{height:clamp(26px,3.5dvh,36px);margin:0 auto;gap:clamp(55px,20vw,120px)}
+#game #category{order:5;margin:0;min-height:0;font-size:clamp(13px,2dvh,20px)}
+#game header{order:0}#game .game-tools{order:1}#game #media095{order:2}#game #stage{order:3}#game #hand090{order:6}#game .controls{order:7}#game .help{order:8}#game .options{order:9}
+#game .options{justify-content:center;flex-wrap:wrap;font:clamp(11px,1.5dvh,16px) system-ui}#game #gameVault090{font:800 clamp(10px,1.5dvh,15px) system-ui;padding:8px 10px;white-space:nowrap}
+@media (orientation:portrait){#game{gap:clamp(3px,.65dvh,7px);max-width:850px;padding: max(4px,env(safe-area-inset-top)) 6px max(8px,env(safe-area-inset-bottom))}#game header{min-height:clamp(38px,5.8dvh,60px);grid-template-columns:1fr auto 1fr}#game header img{max-height:5.8dvh}#game .sound-settings{left:19%;top:max(4px,env(safe-area-inset-top))}#game .game-tools{width:100%;max-width:none}#game .game-tools #goblinButton,#game .game-tools #gameAlert,#game .game-tools #stickerButton{width:clamp(45px,17vw,135px)}#game .game-tools #goblinButton img,#game .game-tools #gameAlert img,#game .game-tools #stickerButton img{height:clamp(40px,7dvh,112px);max-height:none}#game #stage{--step:clamp(6px,2.8vw,26px);--deck-w:min(calc(100cqw - 3 * var(--step) - 14px),calc(100cqh * 5 / 7),620px)}#game #hand090{max-width:min(100%,52dvh,780px);gap:clamp(5px,2vw,16px);padding:0 4px}#game .controls{gap:8px}#game .controls button{min-height:clamp(32px,4.6dvh,65px)}#game .handNav093{width:5%;font-size:22px}}
+#game #stage .stackLayer093>img:not(.miniLogo):not(.miniIcon){object-fit:contain!important}#game #stage .rear img{object-fit:contain}#game #stage .stackLayer093{z-index:0}#game #stage #card{z-index:2}
+</style><script>(()=>{const g=document.getElementById('game'),v=document.getElementById('gameVault090'),o=g.querySelector('.options');o.prepend(v);const a=document.getElementById('speech090'),b=document.getElementById('watchDemo');a.replaceChildren(document.createTextNode('AUDIO'));b.replaceChildren(document.createTextNode('VIDEO'));})();</script></body></html>
